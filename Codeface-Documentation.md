@@ -50,7 +50,7 @@ If Xcode is installed, LSPService automatically finds <a href="https://github.co
 
 * SourceKit-LSP supports Swift Packages but not Xcode projects.
   
-* To update what SourceKit-LSP can "see", you have to <code>`swift build`</code> the package from the terminal before importing it into a Codeface file. This is due to a <a href="https://github.com/apple/sourcekit-lsp#caveats">caveat</a> of SourceKit-LSP, which is still at an early stage. If the package contains a test target, you also need to build test, for instance via <code>`swift test`</code>, to see the dependencies originating from the tests.
+* To update what SourceKit-LSP can "see", you have to `swift build` the package from the terminal before importing it into a Codeface file. This is due to a <a href="https://github.com/apple/sourcekit-lsp#caveats">caveat</a> of SourceKit-LSP, which is still at an early stage. If the package contains a test target, you also need to build test, for instance via `swift test`, to see the dependencies originating from the tests.
   
 * Sometimes, deleting the hidden ".build" folder within the package before building it helps to update everything. You can show and hide hidden files on macOS via shift + ⌘ + . (Shift + Command + Dot).
 
@@ -66,7 +66,7 @@ If your code is in an Xcode project, you can use a little "trick" to visualize i
 
 ### 📕 Why Is My Swift Package Not Visualized Correctly?
 
-As described above, you have to <code>`swift build`</code> the package from the terminal before importing it into a .codebase file. This will update what <a href="https://github.com/apple/sourcekit-lsp" target="_blank">Apple's LSP server</a> can "see" during the import.
+As described above, you have to `swift build` the package from the terminal before importing it into a .codebase file. This will update what <a href="https://github.com/apple/sourcekit-lsp" target="_blank">Apple's LSP server</a> can "see" during the import.
 
 Sometimes, it's also necessary to delete the hidden ".build" folder inside the package folder before building the package. You can show and hide hidden files on macOS via shift + ⌘ + . (Shift + Command + Dot).
 
@@ -74,9 +74,9 @@ Sometimes, it's also necessary to delete the hidden ".build" folder inside the p
 
 ### 📕 How Do I Setup the Dart LSP Server?
 
-Dart includes an <a href="https://github.com/dart-lang/sdk/tree/main/pkg/analysis_server/tool/lsp_spec" target="_blank">official Dart language server</a>. When Dart is installed (possibly as part of Flutter), you should be able to launch its language server via <code>`dart language-server`</code>. It seems the client id and -version arguments are not required.
+Dart includes an <a href="https://github.com/dart-lang/sdk/tree/main/pkg/analysis_server/tool/lsp_spec" target="_blank">official Dart language server</a>. When Dart is installed (possibly as part of Flutter), you should be able to launch its language server via `dart language-server`. It seems the client id and -version arguments are not required.
 
-When adding an entry for Dart into the LSPServiceConfig.json file, you need to provide the full path to Dart. You can determine that path via the shell command <code>`which dart`</code>. The entry may then look something like this:
+When adding an entry for Dart into the LSPServiceConfig.json file, you need to provide the full path to Dart. You can determine that path via the shell command `which dart`. The entry may then look something like this:
 
 ```json
 "dart" : {
