@@ -1,5 +1,3 @@
-# Codeface Documentation
-
 _⚠️ This page is still new and continuously growing. Latest update: August 13, 2023_
         
 ## General Questions
