@@ -10,19 +10,19 @@ You can always write at <a href="mailto:hello@codeface.io">hello@codeface.io</a>
         
 ### 📕 What Does Codeface Do Exactly?
 
-Have a look at <a href="../blog/posts/visualizing-sourcekit-lsp-in-codeface/index.html">this showcase</a>.
+Have a look at <a href="https://codeface.io/blog/posts/visualizing-sourcekit-lsp-in-codeface/index.html">this showcase</a>.
         
 ### 📕 How Can I Try It Out Quickly?
 
-Install Codeface <a href="https://apps.apple.com/app/codeface/id1578175415" target="_blank">from the Mac App Store</a>. Then download and open <a href="../blog/posts/try-codeface-with-codebase-files-to-download/index.html">one of theses files</a>.
-        
+Install Codeface <a href="https://apps.apple.com/app/codeface/id1578175415" target="_blank">from the Mac App Store</a>. Then download and open <a href="https://codeface.io/blog/posts/try-codeface-with-codebase-files-to-download/index.html">one of theses files</a>.
+
 ## Language Support Via LSP and LSPService
 
 ### 📕 Why Do I Not See Any Arrows?
 
 To see dependency arrows and symbols, Codeface must talk to LSPService while importing a code folder. LSPService is a free open-source webservice that you can download and run on your machine. It can launch LSP servers and thereby provide Codeface detailed information about codebases of virtually all languages.
         
-<a href="../blog/posts/using-lsp-servers-in-codeface-via-lspservice/index.html">This tutorial</a> describes how to setup and use LSPService.
+<a href="https://codeface.io/blog/posts/using-lsp-servers-in-codeface-via-lspservice/index.html">This tutorial</a> describes how to setup and use LSPService.
         
 Note that automatic Swift support only works for Swift packages, since <a href="https://github.com/apple/sourcekit-lsp" target="_blank">Apple's LSP server</a> does not support Xcode projects.
 
@@ -30,7 +30,7 @@ In following sections, you find more infos on support for [Swift (Apple platform
 
 ### 📕 How Does LSPService Work?
 
-Have a look at <a href="../blog/posts/using-lsp-servers-in-codeface-via-lspservice/index.html">this tutorial</a>.
+Have a look at <a href="https://codeface.io/blog/posts/using-lsp-servers-in-codeface-via-lspservice/index.html">this tutorial</a>.
         
 ### 📕 Why Do I Even Need LSPService? That's Cumbersome!
 
