@@ -26,8 +26,8 @@ To see dependency arrows and symbols, Codeface must talk to LSPService while imp
         
 Note that automatic Swift support only works for Swift packages, since <a href="https://github.com/apple/sourcekit-lsp" target="_blank">Apple's LSP server</a> does not support Xcode projects.
 
-In following sections, you find more infos on support for [Swift (Apple platforms)](#swift), <a href="#dart">Dart (Flutter)</a> and <a href="#kotlin">Kotlin (Android and KMP)</a>.
-       
+In following sections, you find more infos on support for [Swift (Apple platforms)](#language-support-for-swift-apple-platforms), [Dart (Flutter)](#language-support-for-dart-flutter) and [Kotlin (Android and KMP)](#language-support-for-kotlin-android-and-kmp).
+
 ### 📕 How Does LSPService Work?
 
 Have a look at <a href="../blog/posts/using-lsp-servers-in-codeface-via-lspservice/index.html">this tutorial</a>.
@@ -44,8 +44,6 @@ When using an LSP server, importing larger codebases does indeed take long becau
 
 You can accelerate loading a codebase visualization again by saving it to a .codebase file. Such a file stores a whole codebase, including all the data retrieved from an LSP server. Loading a codebase from file is much faster. So when you don't need to update the visualization, you can open it in Codeface without waiting for the LSP server.
 
-<span id="swift"/>
-
 ## Language Support For Swift (Apple Platforms)
 
 ### 📕 How Do I Setup the Swift LSP Server?
@@ -53,9 +51,9 @@ You can accelerate loading a codebase visualization again by saving it to a .cod
 If Xcode is installed, LSPService automatically finds <a href="https://github.com/apple/sourcekit-lsp" target="_blank">Apple's LSP server (SourceKit-LSP)</a>, which supports Swift code. Using it with Swift code, you have to be aware of a few things:
 
 * SourceKit-LSP supports Swift Packages but not Xcode projects.
-        
+  
 * To update what SourceKit-LSP can "see", you have to <code>`swift build`</code> the package from the terminal before importing it into a Codeface file. This is due to a <a href="https://github.com/apple/sourcekit-lsp#caveats">caveat</a> of SourceKit-LSP, which is still at an early stage. If the package contains a test target, you also need to build test, for instance via <code>`swift test`</code>, to see the dependencies originating from the tests.
-        
+  
 * Sometimes, deleting the hidden ".build" folder within the package before building it helps to update everything. You can show and hide hidden files on macOS via shift + ⌘ + . (Shift + Command + Dot).
 
 The same LSP server from Apple should also work for Objective-c, C++ and C.
@@ -74,10 +72,8 @@ As described above, you have to <code>`swift build`</code> the package from the 
 
 Sometimes, it's also necessary to delete the hidden ".build" folder inside the package folder before building the package. You can show and hide hidden files on macOS via shift + ⌘ + . (Shift + Command + Dot).
 
-<span id="dart"/>
-
 ## Language Support for Dart (Flutter)
-        
+
 ### 📕 How Do I Setup the Dart LSP Server?
 
 Dart includes an <a href="https://github.com/dart-lang/sdk/tree/main/pkg/analysis_server/tool/lsp_spec" target="_blank">official Dart language server</a>. When Dart is installed (possibly as part of Flutter), you should be able to launch its language server via <code>`dart language-server`</code>. It seems the client id and -version arguments are not required.
@@ -95,8 +91,6 @@ When adding an entry for Dart into the LSPServiceConfig.json file, you need to p
 ```
 
 As with most languages, it is important to build a Dart-/Flutter project before importing it into Codeface.
-
-<span id="kotlin"/>
 
 ## Language Support For Kotlin (Android and <a href="https://kotlinlang.org/docs/multiplatform.html" target="_blank">KMP</a>)
 
